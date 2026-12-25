@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Akashkumar Singh 👋
+## MERN Stack Developer | India
 
-<!--
-**AAkash001122/AAkash001122** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web applications with MongoDB, Express, React and Node.js.
+**Open to full-time roles and freelance projects.**
 
-Here are some ideas to get you started:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/akashkumar-singh-54581320b/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+## 🚀 Live Projects
+| Project | Domain | Link |
+|---|---|---|
+| **Movement Creations** | Music, video and movie distribution | [Visit](https://movementcreations.in) |
+| **CineCMS** | Music distribution and rights management | [Visit](https://cinecms.in) |
+| **ActivYoddha** | Sports nutrition brand | [Visit](https://activyoddha.com) |
+| **Mannequin Care** | Beauty and hygiene online store | [Visit](https://mannequincare.in) |
+| **Ansuya Surgicals** | Surgical dressings manufacturer | [Visit](https://ansuyasurgicals.com) |
+| **Prevego** | Business website | [Visit](https://prevego.in) |
+
+## 💼 How I Can Help
+- Business websites and online stores
+- Admin dashboards and REST APIs
+- Bug fixing in React and Node.js
