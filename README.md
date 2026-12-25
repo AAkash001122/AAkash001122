@@ -17,6 +17,7 @@ I build web applications with MongoDB, Express, React and Node.js.
 ## 🚀 Live Projects
 | Project | Domain | Link |
 |---|---|---|
+| **SkyTech** | Agency website with admin panel · React, Node.js, Express, MongoDB | [Visit](https://skytechf-uwsw.vercel.app) · [Frontend](https://github.com/AAkash001122/Skytechf) · [Backend](https://github.com/AAkash001122/Skytechb) |
 | **Movement Creations** | Music, video and movie distribution | [Visit](https://movementcreations.in) |
 | **CineCMS** | Music distribution platform: releases, royalties, payouts, AI assistant · React, Node.js, PostgreSQL | [Visit](https://cinecms.in) |
 | **ActivYoddha** | Sports nutrition brand | [Visit](https://activyoddha.com) |
