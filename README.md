@@ -8,6 +8,7 @@ I build web applications with MongoDB, Express, React and Node.js.
 
 ## 🛠 Tech Stack
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
@@ -17,7 +18,7 @@ I build web applications with MongoDB, Express, React and Node.js.
 | Project | Domain | Link |
 |---|---|---|
 | **Movement Creations** | Music, video and movie distribution | [Visit](https://movementcreations.in) |
-| **CineCMS** | Music distribution and rights management | [Visit](https://cinecms.in) |
+| **CineCMS** | Music distribution platform: releases, royalties, payouts, AI assistant · React, Node.js, PostgreSQL | [Visit](https://cinecms.in) |
 | **ActivYoddha** | Sports nutrition brand | [Visit](https://activyoddha.com) |
 | **Mannequin Care** | Beauty and hygiene online store | [Visit](https://mannequincare.in) |
 | **Ansuya Surgicals** | Surgical dressings manufacturer | [Visit](https://ansuyasurgicals.com) |
